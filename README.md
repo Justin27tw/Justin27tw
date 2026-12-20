@@ -26,14 +26,14 @@ Here are some ideas to get you started:
 
 | 排名 | 語言 | 程式碼量 | 佔比 | 儲存庫數 |
 | :---: | :--- | ---: | ---: | ---: |
-| 1 | HTML | 28.07 MB | 57.57% | 18 |
-| 2 | Python | 12.09 MB | 24.81% | 10 |
-| 3 | Java | 6.96 MB | 14.27% | 1 |
+| 1 | HTML | 28.07 MB | 57.54% | 18 |
+| 2 | Python | 12.09 MB | 24.80% | 10 |
+| 3 | Java | 6.96 MB | 14.26% | 1 |
 | 4 | C# | 421.7 KB | 0.84% | 8 |
 | 5 | TeX | 310.3 KB | 0.62% | 1 |
 | 6 | CSS | 265.6 KB | 0.53% | 13 |
 | 7 | Kotlin | 242.9 KB | 0.49% | 1 |
-| 8 | JavaScript | 166.8 KB | 0.33% | 9 |
+| 8 | JavaScript | 193.0 KB | 0.39% | 9 |
 | 9 | ShaderLab | 94.6 KB | 0.19% | 1 |
 | 10 | TypeScript | 74.3 KB | 0.15% | 1 |
 | 11 | R | 30.0 KB | 0.06% | 1 |
@@ -44,6 +44,6 @@ Here are some ideas to get you started:
 | 16 | Go Template | 356 B | <0.01% | 1 |
 | 17 | Dockerfile | 109 B | <0.01% | 1 |
 
-> 總計：**48.75 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 20:37 (UTC+8)
+> 總計：**48.78 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 22:59 (UTC+8)
 </details>
 <!-- LANG_STATS:END -->
