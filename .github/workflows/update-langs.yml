@@ -25,9 +25,9 @@ jobs:
           show_repo_count: "true"
           ui_lang: "zh-TW"
           timezone_offset: "8"
-          enable_traffic:"true"
-          traffic_include_private:"false"
-          traffic_show_clones:"true"
+          enable_traffic: "true"
+          traffic_include_private: "false"
+          traffic_show_clones: "true"
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
