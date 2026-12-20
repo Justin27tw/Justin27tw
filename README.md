@@ -21,6 +21,11 @@ Here are some ideas to get you started:
   <img alt="開發語言總佔比統計" src="./assets/languages-light.svg" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/traffic-dark.svg" />
+  <img alt="儲存庫流量總覽統計" src="./assets/traffic-light.svg" />
+</picture>
+
 <details>
 <summary>展開查看完整語言明細（共 17 種語言／32 個儲存庫）</summary>
 
@@ -44,13 +49,17 @@ Here are some ideas to get you started:
 | 16 | Go Template | 356 B | <0.01% | 1 |
 | 17 | Dockerfile | 109 B | <0.01% | 1 |
 
+> 總計：**48.78 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 23:13 (UTC+8)
+</details>
+
+<details>
+<summary>展開查看流量數據表與計算說明</summary>
+
 | 流量指標 | 近 14 天 | 累積總計（自 2026-12-06 起） |
 | :--- | ---: | ---: |
 | 瀏覽次數 (Views) | 286 | 286 |
 | Git Clone 次數 | 967 | 967 |
 
 > 流量僅加總次數，不直接相加各儲存庫或每日不重複訪客數（避免重複計算）；GitHub API 僅保留最近 14 天，累積值係透過每日排程保存匿名加總紀錄計算。
-
-> 總計：**48.78 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 23:03 (UTC+8)
 </details>
 <!-- LANG_STATS:END -->
