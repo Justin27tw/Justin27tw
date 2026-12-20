@@ -22,19 +22,19 @@ Here are some ideas to get you started:
 </picture>
 
 <details>
-<summary>展開查看完整語言明細（共 17 種語言／31 個儲存庫）</summary>
+<summary>展開查看完整語言明細（共 17 種語言／32 個儲存庫）</summary>
 
 | 排名 | 語言 | 程式碼量 | 佔比 | 儲存庫數 |
 | :---: | :--- | ---: | ---: | ---: |
-| 1 | HTML | 28.06 MB | 57.66% | 17 |
-| 2 | Python | 12.09 MB | 24.85% | 10 |
-| 3 | Java | 6.96 MB | 14.29% | 1 |
-| 4 | C# | 421.7 KB | 0.85% | 8 |
+| 1 | HTML | 28.07 MB | 57.57% | 18 |
+| 2 | Python | 12.09 MB | 24.81% | 10 |
+| 3 | Java | 6.96 MB | 14.27% | 1 |
+| 4 | C# | 421.7 KB | 0.84% | 8 |
 | 5 | TeX | 310.3 KB | 0.62% | 1 |
-| 6 | CSS | 261.7 KB | 0.53% | 12 |
+| 6 | CSS | 265.6 KB | 0.53% | 13 |
 | 7 | Kotlin | 242.9 KB | 0.49% | 1 |
-| 8 | ShaderLab | 94.6 KB | 0.19% | 1 |
-| 9 | JavaScript | 87.9 KB | 0.18% | 8 |
+| 8 | JavaScript | 166.8 KB | 0.33% | 9 |
+| 9 | ShaderLab | 94.6 KB | 0.19% | 1 |
 | 10 | TypeScript | 74.3 KB | 0.15% | 1 |
 | 11 | R | 30.0 KB | 0.06% | 1 |
 | 12 | PowerShell | 25.1 KB | 0.05% | 1 |
@@ -44,6 +44,6 @@ Here are some ideas to get you started:
 | 16 | Go Template | 356 B | <0.01% | 1 |
 | 17 | Dockerfile | 109 B | <0.01% | 1 |
 
-> 總計：**48.67 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 19:57 (UTC+8)
+> 總計：**48.75 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-20 20:37 (UTC+8)
 </details>
 <!-- LANG_STATS:END -->
