@@ -51,7 +51,7 @@ Here are some ideas to get you started:
 | 18 | Go Template | 356 B | <0.01% | 1 |
 | 19 | Dockerfile | 109 B | <0.01% | 1 |
 
-> 總計：**50.16 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-30 06:01 (UTC+8)
+> 總計：**50.16 MB**（依 GitHub Linguist 辨識之位元組數加總；四捨五入後總和可能微幅誤差 0.01%）。更新時間：2026-12-31 05:51 (UTC+8)
 </details>
 
 <details>
@@ -59,8 +59,8 @@ Here are some ideas to get you started:
 
 | 流量指標 | 近 14 天 | 累積總計（自 2026-12-06 起） |
 | :--- | ---: | ---: |
-| 瀏覽次數 (Views) | 360 | 611 |
-| Git Clone 次數 | 1,597 | 2,085 |
+| 瀏覽次數 (Views) | 363 | 620 |
+| Git Clone 次數 | 1,638 | 2,166 |
 
 > 流量僅加總次數，不直接相加各儲存庫或每日不重複訪客數（避免重複計算）；GitHub API 僅保留最近 14 天，累積值係透過每日排程保存匿名加總紀錄計算。
 </details>
